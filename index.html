@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>İşCepte • İlan & Başvuru Platformu</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="home">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge"></span>
+        <span>İşCepte</span>
+      </a>
+
+      <nav class="nav" aria-label="Ana Menü">
+        <a data-nav href="index.html">Anasayfa</a>
+        <a data-nav href="ilanlar.html">İlanlar</a>
+        <a data-nav href="ilan-ver.html">İlan Ver</a>
+        <a data-nav href="profil.html">Profil</a>
+      </nav>
+
+      <div class="actions">
+        <button id="burger" class="burger" aria-label="Menüyü Aç/Kapat">
+          <span></span><span></span><span></span>
+        </button>
+        <a class="btn primary" href="ilan-ver.html">
+          <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
+          İlan Ekle
+        </a>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="mobileNav" class="mobile-nav">
+        <a data-nav href="index.html">Anasayfa</a>
+        <a data-nav href="ilanlar.html">İlanlar</a>
+        <a data-nav href="ilan-ver.html">İlan Ver</a>
+        <a data-nav href="profil.html">Profil</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="card pad">
+          <div class="kicker">Yerel ilan • Hızlı başvuru • LocalStorage</div>
+          <div class="h1">İş bul, ilan ver, başvurularını takip et.</div>
+          <p class="p">
+            Bu proje, Web Tasarımı dersi için çok sayfalı bir platform örneğidir.
+            İlanlar ve başvurular tarayıcıda saklanır (LocalStorage).
+          </p>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn primary" href="ilanlar.html">İlanlara Git</a>
+            <a class="btn" href="profil.html">Başvurularım</a>
+          </div>
+
+          <div class="chips">
+            <span class="chip">Responsive Menü</span>
+            <span class="chip">Form Doğrulama</span>
+            <span class="chip">Filtre • Arama • Sıralama</span>
+            <span class="chip">LocalStorage CRUD</span>
+          </div>
+        </div>
+
+        <div class="card pad" style="display:grid; gap:12px;">
+          <div class="stat">
+            <span>Toplam İlan</span>
+            <b data-stat="jobs">—</b>
+          </div>
+          <div class="stat">
+            <span>Toplam Başvuru</span>
+            <b data-stat="apps">—</b>
+          </div>
+          <div class="stat">
+            <span>En Popüler Kategori</span>
+            <b data-stat="topcat">—</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Öne Çıkan İlanlar</h2>
+            <p>En son eklenen ilanlar (demo veriler otomatik gelir).</p>
+          </div>
+          <a class="btn" href="ilanlar.html">Hepsini Gör</a>
+        </div>
+
+        <div id="featuredJobs" class="grid">
+          <!-- JS doldurur -->
+        </div>
+
+        <div class="hr"></div>
+
+        <div class="footer">
+          <div>© <span id="y"></span> İşCepte • Web Tasarımı Projesi</div>
+          <div style="margin-top:6px">İpucu: Live Server ile açarsan sayfalar arası daha rahat gezersin.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

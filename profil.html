@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>İşCepte • Profil</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="profile">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge"></span>
+        <span>İşCepte</span>
+      </a>
+
+      <nav class="nav" aria-label="Ana Menü">
+        <a data-nav href="index.html">Anasayfa</a>
+        <a data-nav href="ilanlar.html">İlanlar</a>
+        <a data-nav href="ilan-ver.html">İlan Ver</a>
+        <a data-nav href="profil.html">Profil</a>
+      </nav>
+
+      <div class="actions">
+        <button id="burger" class="burger" aria-label="Menüyü Aç/Kapat">
+          <span></span><span></span><span></span>
+        </button>
+        <a class="btn" href="ilanlar.html">İlanlara Dön</a>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="mobileNav" class="mobile-nav">
+        <a data-nav href="index.html">Anasayfa</a>
+        <a data-nav href="ilanlar.html">İlanlar</a>
+        <a data-nav href="ilan-ver.html">İlan Ver</a>
+        <a data-nav href="profil.html">Profil</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Profil</h2>
+          <p>Profil bilgisi + başvuruların listesi.</p>
+        </div>
+        <button id="clearApps" class="btn danger">Tüm Başvuruları Sil</button>
+      </div>
+
+      <div class="grid">
+        <div class="col-4">
+          <div class="card pad">
+            <div class="kicker">Profil Bilgileri</div>
+            <div style="height:10px"></div>
+
+            <form id="profileForm" class="form" novalidate>
+              <div>
+                <label>Ad Soyad</label>
+                <input name="fullName" class="field" placeholder="Örn: Xreybes" required />
+              </div>
+              <div>
+                <label>Telefon (opsiyonel)</label>
+                <input name="phone" class="field" placeholder="05xx..." />
+              </div>
+              <div>
+                <label>Şehir</label>
+                <input name="city" class="field" placeholder="Örn: Malatya" />
+              </div>
+              <div>
+                <label>Bio</label>
+                <textarea name="bio" class="field" rows="4" placeholder="Kendinden kısaca bahset..."></textarea>
+              </div>
+
+              <div id="pErr" class="error"></div>
+              <div id="pOk" class="success"></div>
+
+              <button class="btn primary" type="submit">Kaydet</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-8">
+          <div class="card pad">
+            <div class="kicker">Başvurularım</div>
+            <p class="p" style="margin-top:8px">İlanlara “Başvur” diyerek eklediğin kayıtlar burada görünür.</p>
+          </div>
+
+          <div style="height:12px"></div>
+
+          <div id="appsWrap" class="grid">
+            <!-- JS doldurur -->
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <div class="hr"></div>
+        <div>Bu sayfa sadece LocalStorage demo: gerçek kullanıcı sistemi yok.</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

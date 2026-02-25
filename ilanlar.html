@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>İşCepte • İlanlar</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="list">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge"></span>
+        <span>İşCepte</span>
+      </a>
+
+      <nav class="nav" aria-label="Ana Menü">
+        <a data-nav href="index.html">Anasayfa</a>
+        <a data-nav href="ilanlar.html">İlanlar</a>
+        <a data-nav href="ilan-ver.html">İlan Ver</a>
+        <a data-nav href="profil.html">Profil</a>
+      </nav>
+
+      <div class="actions">
+        <button id="burger" class="burger" aria-label="Menüyü Aç/Kapat">
+          <span></span><span></span><span></span>
+        </button>
+        <a class="btn primary" href="ilan-ver.html">İlan Ekle</a>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="mobileNav" class="mobile-nav">
+        <a data-nav href="index.html">Anasayfa</a>
+        <a data-nav href="ilanlar.html">İlanlar</a>
+        <a data-nav href="ilan-ver.html">İlan Ver</a>
+        <a data-nav href="profil.html">Profil</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>İlanlar</h2>
+          <p>Arama + filtre + sıralama, hepsi JS ile çalışır.</p>
+        </div>
+        <a class="btn" href="profil.html">Başvurularım</a>
+      </div>
+
+      <div class="card pad">
+        <div class="filters">
+          <input id="q" class="field" placeholder="Ara: başlık, açıklama, ilçe..." />
+          <select id="cat" class="field select">
+            <option value="">Kategori (Tümü)</option>
+            <option>Temizlik</option>
+            <option>Taşıma</option>
+            <option>Bahçe</option>
+            <option>Teknik</option>
+            <option>İnşaat</option>
+            <option>Diğer</option>
+          </select>
+          <select id="city" class="field select">
+            <option value="">Şehir (Tümü)</option>
+          </select>
+          <select id="sort" class="field select">
+            <option value="new">Sırala: En Yeni</option>
+            <option value="priceDesc">Sırala: Ücret (Azalan)</option>
+            <option value="priceAsc">Sırala: Ücret (Artan)</option>
+          </select>
+          <button id="clearFilters" class="btn">Filtreleri Sıfırla</button>
+        </div>
+        <div class="help" style="margin-top:10px">
+          Not: “İlanı Sil” demo amaçlı açık (LocalStorage’dan kaldırır).
+        </div>
+      </div>
+
+      <div style="height:12px"></div>
+
+      <div id="jobsWrap" class="grid">
+        <!-- JS doldurur -->
+      </div>
+
+      <div class="footer">
+        <div class="hr"></div>
+        <div>İlanlar LocalStorage’da tutulur. Gerçek backend yok.</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

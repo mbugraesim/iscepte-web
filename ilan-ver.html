@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>İşCepte • İlan Ver</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="create">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge"></span>
+        <span>İşCepte</span>
+      </a>
+
+      <nav class="nav" aria-label="Ana Menü">
+        <a data-nav href="index.html">Anasayfa</a>
+        <a data-nav href="ilanlar.html">İlanlar</a>
+        <a data-nav href="ilan-ver.html">İlan Ver</a>
+        <a data-nav href="profil.html">Profil</a>
+      </nav>
+
+      <div class="actions">
+        <button id="burger" class="burger" aria-label="Menüyü Aç/Kapat">
+          <span></span><span></span><span></span>
+        </button>
+        <a class="btn" href="ilanlar.html">İlanlara Dön</a>
+      </div>
+    </div>
+
+    <div class="container">
+      <div id="mobileNav" class="mobile-nav">
+        <a data-nav href="index.html">Anasayfa</a>
+        <a data-nav href="ilanlar.html">İlanlar</a>
+        <a data-nav href="ilan-ver.html">İlan Ver</a>
+        <a data-nav href="profil.html">Profil</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>İlan Ver</h2>
+          <p>Form doğrulama + LocalStorage kayıt.</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="col-8">
+          <div class="card pad">
+            <form id="createForm" class="form" novalidate>
+              <div>
+                <label>İlan Başlığı</label>
+                <input name="title" class="field" placeholder="Örn: Ev Temizliği (1 Gün)" required />
+                <div class="help">En az 5 karakter.</div>
+              </div>
+
+              <div class="row">
+                <div>
+                  <label>Kategori</label>
+                  <select name="category" class="field" required>
+                    <option value="">Seç</option>
+                    <option>Temizlik</option>
+                    <option>Taşıma</option>
+                    <option>Bahçe</option>
+                    <option>Teknik</option>
+                    <option>İnşaat</option>
+                    <option>Diğer</option>
+                  </select>
+                </div>
+                <div>
+                  <label>Çalışma Türü</label>
+                  <select name="type" class="field" required>
+                    <option value="">Seç</option>
+                    <option>Günlük</option>
+                    <option>İş Başı</option>
+                    <option>Saatlik</option>
+                    <option>Haftalık</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="row">
+                <div>
+                  <label>Şehir</label>
+                  <input name="city" class="field" placeholder="Örn: İstanbul" required />
+                </div>
+                <div>
+                  <label>İlçe</label>
+                  <input name="district" class="field" placeholder="Örn: Kadıköy" required />
+                </div>
+              </div>
+
+              <div class="row">
+                <div>
+                  <label>Ücret (TL)</label>
+                  <input name="price" type="number" min="1" class="field" placeholder="Örn: 2000" required />
+                  <div class="help">0’dan büyük olmalı.</div>
+                </div>
+                <div>
+                  <label>Hızlı İpucu</label>
+                  <div class="card pad" style="background: rgba(255,255,255,.04); border-radius: 14px;">
+                    <div class="help">
+                      Net yaz: <b>iş süresi</b>, <b>malzeme durumu</b>, <b>zaman</b>.
+                      Başvuru sayısı ciddi artar.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <label>Açıklama</label>
+                <textarea name="desc" class="field" rows="5" placeholder="İş detayları…" required></textarea>
+                <div class="help">En az 20 karakter.</div>
+              </div>
+
+              <div id="formErr" class="error"></div>
+              <div id="formOk" class="success"></div>
+
+              <button class="btn primary" type="submit">İlanı Yayınla</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="card pad">
+            <div class="kicker">Kontrol Listesi</div>
+            <div class="p" style="margin-top:8px">
+              ✅ Başlık net mi?<br/>
+              ✅ Kategori doğru mu?<br/>
+              ✅ Şehir/İlçe doğru mu?<br/>
+              ✅ Ücret gerçekçi mi?<br/>
+              ✅ Açıklama yeterince detaylı mı?
+            </div>
+            <div class="hr"></div>
+            <a class="btn" href="ilanlar.html">İlanları Gör</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
